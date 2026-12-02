@@ -64,5 +64,134 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-DeepSwapAI is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://deepswapai.com/
+DeepSwapAI provides a browser‑based AI face‑swap service that lets users transform faces in photos, batches of images, group photos, videos and GIFs. The platform offers one‑time credits, watermark‑free outputs, and guarantees media deletion within 24 hours. It emphasizes responsible synthetic media use, offering clear attribution, privacy controls, and a pricing model based on credits. The service is operated by Hong Kong Deepswap Company Limited and is separate from other similarly named domains.
+
+**Areas:** AI · FaceSwap · ImageProcessing · SyntheticMedia · DeepLearning
+
+## DeepSwapAI on APIs.io
+
+Everything profiled for DeepSwapAI is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/deepswapai-com/](https://apis.io/providers/deepswapai-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (5)
+
+- [DeepSwapAI Batch photo API](https://apis.io/apis/deepswapai-com/deepswapai-com-batch-photo-api/) — One face to multiple photos, or multiple source faces to one target photo.
+- [DeepSwapAI GIF API](https://apis.io/apis/deepswapai-com/deepswapai-com-gif-api/) — One face reference and one GIF or short MP4/WebM clip.
+- [DeepSwapAI Group photo API](https://apis.io/apis/deepswapai-com/deepswapai-com-group-photo-api/) — Map up to ten replacement identities into one group photo.
+- [DeepSwapAI Photo API](https://apis.io/apis/deepswapai-com/deepswapai-com-photo-api/) — One face reference and one target photo.
+- [DeepSwapAI Video API](https://apis.io/apis/deepswapai-com/deepswapai-com-video-api/) — One face reference and one MP4, MOV, or WebM target.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [DeepSwapAI Agentic Access](https://apis.io/agentic-access/deepswapai-com/deepswapai-com-agentic-access/)
+
+#### JSON Schema (2)
+
+The data models the API reads and writes.
+
+- [Task](https://apis.io/schemas/deepswapai-com/deepswapai-com-task/)
+- [TaskAccepted](https://apis.io/schemas/deepswapai-com/deepswapai-com-task-accepted/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Deepswapai Com Context](https://apis.io/jsonld/deepswapai-com/deepswapai-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [DeepSwapAI API Rules](https://apis.io/rules/deepswapai-com/deepswapai-com-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [DeepSwapAI Authentication](https://apis.io/security/deepswapai-com/deepswapai-com-authentication/)
+- [DeepSwapAI Domain Security](https://apis.io/security/deepswapai-com/deepswapai-com-domain-security/)
+- [DeepSwapAI Vulnerability Disclosure](https://apis.io/security/deepswapai-com/deepswapai-com-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [DeepSwapAI Plans Pricing](https://apis.io/plans/deepswapai-com/deepswapai-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://deepswapai.com/)
+- [Documentation](https://deepswapai.com/guides)
+- [API reference](https://deepswapai.com/face-swap-api)
+- [Pricing](https://deepswapai.com/pricing)
+- [Security](https://deepswapai.com/privacy)
+- [Trust centre](https://deepswapai.com/trust)
+- [Terms of service](https://deepswapai.com/terms)
+- [Privacy policy](https://deepswapai.com/privacy)
+
+## API Evangelist rating
+
+**Kin Score 57.7** — strong · rubric 0.30.0 · scored 2026-12-02
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.9 |
+| Contract quality | 71.7 |
+| Contract governance | 79.1 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 35.0 |
+| Access clarity | 54.9 |
+
+**Agent readiness 44.7** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 32.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/deepswapai-com/](https://apis.io/providers/deepswapai-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for DeepSwapAI: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/deepswapai-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
